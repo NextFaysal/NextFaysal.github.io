@@ -4,10 +4,10 @@
 
 ## Key pages
 - [Home](https://faysalmolla.me/): Who Faysal Molla is and what he builds.
-- [About](https://faysalmolla.me/about/): Biography, timeline and education.
-- [Work](https://faysalmolla.me/work/): Selected projects and client/organisation websites.
-- [Services](https://faysalmolla.me/services/): AI agents for research, support and operations; Qosprey Agent Sprint (one workflow automated in 14 days; pricing quoted after a free audit).
-- [Contact](https://faysalmolla.me/contact/): WhatsApp and Facebook are his preferred contact routes.
+- [About](https://faysalmolla.me/#/about): Biography, timeline and education.
+- [Work](https://faysalmolla.me/#/work): Selected projects and client/organisation websites.
+- [Services](https://faysalmolla.me/#/services): AI agents for research, support and operations; Qosprey Agent Sprint (one workflow automated in 14 days; pricing quoted after a free audit).
+- [Contact](https://faysalmolla.me/#/contact): WhatsApp and Facebook are his preferred contact routes.
 
 ## Official profiles
 - LinkedIn: https://www.linkedin.com/in/faysalbd/
