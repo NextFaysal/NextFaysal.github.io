@@ -23,3 +23,18 @@ const io2=new IntersectionObserver(es=>es.forEach(e=>{
   if(e.target===mq)mq.classList.toggle('paused',!e.isIntersecting);
   if(e.target===flow)flow.classList.toggle('in',e.isIntersecting);}),{threshold:.05});
 if(mq)io2.observe(mq);if(flow)io2.observe(flow);
+
+// hero portrait parallax/tilt (desktop, lerp, transform only)
+const pw=document.getElementById('portraitWrap');
+if(pw&&!reduced&&matchMedia('(pointer:fine)').matches){
+  let tx=0,ty=0,cx=0,cy=0,raf=null;
+  const tick=()=>{cx+=(tx-cx)*.09;cy+=(ty-cy)*.09;
+    pw.style.transform=`perspective(900px) rotateY(${cx*5}deg) rotateX(${-cy*5}deg)`;
+    pw.style.setProperty('--px',(cx*12)+'px');pw.style.setProperty('--py',(cy*12)+'px');
+    if(Math.abs(tx-cx)>.001||Math.abs(ty-cy)>.001)raf=requestAnimationFrame(tick);else raf=null;};
+  const kick=()=>{if(!raf)raf=requestAnimationFrame(tick);};
+  pw.parentElement.addEventListener('pointermove',e=>{const r=pw.getBoundingClientRect();
+    tx=Math.max(-1,Math.min(1,(e.clientX-(r.left+r.width/2))/(r.width)));
+    ty=Math.max(-1,Math.min(1,(e.clientY-(r.top+r.height/2))/(r.height)));kick();},{passive:true});
+  pw.parentElement.addEventListener('pointerleave',()=>{tx=0;ty=0;kick();});
+}

@@ -109,3 +109,25 @@ details[open] p{animation:fadeUp .45s ease both}
 @media(prefers-reduced-motion:reduce){.rot span{animation:none}.cue,.dot,.chip,.ghost,.mq{animation:none!important}html.js .reveal{opacity:1;transform:none}}
 
 html,body{overflow-x:clip}
+
+/* creative hero portrait composition */
+.portraitWrap{--px:0px;--py:0px;position:relative;width:min(100%,380px);margin:auto;isolation:isolate;transform-style:preserve-3d;will-change:transform}
+.portraitWrap::before{content:'';position:absolute;inset:8% -12% -6% -12%;background:radial-gradient(closest-side,rgba(198,242,78,.28),rgba(94,234,212,.12) 55%,transparent 72%);z-index:-3;border-radius:50%}
+.portraitWrap .portrait{position:relative;z-index:2;width:100%;border:2px solid transparent;background-clip:padding-box;box-shadow:0 34px 70px rgba(0,0,0,.5),0 0 0 1px rgba(198,242,78,.35),0 0 44px rgba(94,234,212,.16)}
+.pFrame{position:absolute;inset:0;z-index:1;border:1.5px solid rgba(198,242,78,.65);border-radius:190px 190px 22px 22px;transform:translate(calc(15px + var(--px)*.35),calc(15px + var(--py)*.35))}
+.portraitWrap::after{content:'';position:absolute;inset:0;z-index:0;border:1.5px dashed rgba(94,234,212,.45);border-radius:190px 190px 22px 22px;transform:translate(calc(-13px + var(--px)*-.3),calc(-10px + var(--py)*-.3))}
+.pGhost{position:absolute;top:-44px;right:-16px;z-index:-2;font-size:clamp(3.4rem,7vw,5.2rem);font-weight:900;letter-spacing:.03em;color:transparent;-webkit-text-stroke:1px rgba(242,240,233,.20);white-space:nowrap;transform:translate(calc(var(--px)*-.7),calc(var(--py)*-.7))}
+.pDots{position:absolute;top:-24px;left:-34px;z-index:-1;width:132px;height:132px;background-image:radial-gradient(rgba(198,242,78,.55) 1.6px,transparent 1.7px);background-size:15px 15px;transform:translate(calc(var(--px)*.5),calc(var(--py)*.5))}
+.pBadge{position:absolute;left:-38px;bottom:52px;z-index:4;width:106px;height:106px;border-radius:50%;background:linear-gradient(145deg,#17211a,#0d130f);border:1px solid rgba(198,242,78,.55);box-shadow:0 18px 38px rgba(0,0,0,.45);display:grid;place-items:center}
+.pBadge svg{position:absolute;inset:5px;animation:spinBadge 18s linear infinite}
+.pBadge text{font-size:10.2px;font-weight:800;letter-spacing:2.6px;fill:var(--lime)}
+.pBadge i{font-style:normal;color:var(--cyan);font-size:1.35rem}
+@keyframes spinBadge{to{transform:rotate(360deg)}}
+.fChip{position:absolute;z-index:4;padding:9px 14px;border-radius:14px;background:linear-gradient(145deg,rgba(28,38,31,.94),rgba(15,21,17,.94));border:1px solid rgba(198,242,78,.38);box-shadow:0 16px 34px rgba(0,0,0,.42);font-size:.84rem;font-weight:650;color:var(--ink);white-space:nowrap;animation:pop .65s cubic-bezier(.2,.9,.3,1.4) both,floaty 5.5s ease-in-out infinite}
+.fChip b{color:var(--lime)}
+.fc1{top:34px;left:-52px;animation-delay:.85s,.2s;transform:translate(calc(var(--px)*1.15),calc(var(--py)*1.15))}
+.fc2{top:46%;right:-46px;animation-delay:1s,1.1s;transform:translate(calc(var(--px)*1.35),calc(var(--py)*1.35))}
+.fc3{left:-34px;bottom:-18px;animation-delay:1.15s,2s;transform:translate(calc(var(--px)*1.05),calc(var(--py)*1.05))}
+@media(max-width:900px){.fc1{left:-14px}.fc2{right:-12px}.fc3{left:-8px}.pBadge{left:-14px}}
+@media(max-width:760px){.portraitWrap{width:min(88vw,340px);margin:26px auto 30px}.pGhost{top:-34px;right:-4px;font-size:3.2rem}.pDots{left:-12px;top:-16px;width:96px;height:96px}.pBadge{width:86px;height:86px;left:-8px;bottom:64px}.fChip{font-size:.76rem;padding:7px 10px}.fc1{top:20px;left:-6px}.fc2{right:-6px}.fc3{left:2px;bottom:-16px}}
+@media(prefers-reduced-motion:reduce){.pBadge svg,.fChip{animation:none!important}.portraitWrap{transform:none!important}}
