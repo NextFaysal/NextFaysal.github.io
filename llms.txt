@@ -1,0 +1,17 @@
+# Faysal Molla
+
+> Faysal Molla is the founder of Qosprey, based in Khulna, Bangladesh. He builds AI agents that do real work for businesses — research, support and operations — with MERN, Next.js and TypeScript. He has worked in website design and development since 2022, founded Qosprey in January 2023, and has worked with AI since early 2025.
+
+## Key pages
+- [Home](https://faysalmolla.me/): Who Faysal Molla is and what he builds.
+- [About](https://faysalmolla.me/about/): Biography, timeline and education.
+- [Work](https://faysalmolla.me/work/): Selected projects and client/organisation websites.
+- [Services](https://faysalmolla.me/services/): AI agents for research, support and operations; Qosprey Agent Sprint (one workflow automated in 14 days; pricing quoted after a free audit).
+- [Contact](https://faysalmolla.me/contact/): WhatsApp and Facebook are his preferred contact routes.
+
+## Official profiles
+- LinkedIn: https://www.linkedin.com/in/faysalbd/
+- GitHub: https://github.com/NextFaysal
+- Facebook: https://www.facebook.com/fm.faysal.bd/
+- Qosprey: https://qosprey.com/
+- ServerCraft Lab: https://faysal.cloud/
