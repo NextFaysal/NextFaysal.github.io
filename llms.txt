@@ -15,3 +15,14 @@
 - Facebook: https://www.facebook.com/fm.faysal.bd/
 - Qosprey: https://qosprey.com/
 - ServerCraft Lab: https://faysal.cloud/
+
+## Facts
+- Full name: Faysal Molla. Based in Khulna, Bangladesh; works with clients worldwide.
+- Role: Founder at Qosprey (founded January 2023); full-stack JavaScript and AI developer.
+- Stack: MERN, Next.js, React, TypeScript, Node.js.
+- Timeline: website design and development since 2022; AI work since early 2025. His work is not chatbot-focused; he builds AI agents for research, support and operations with human approval on important steps.
+- Offer: Qosprey Agent Sprint — one workflow automated in 14 days. Pricing is quoted only after a free workflow audit; message "AGENT" to start.
+- Education: BA (Hons) in English Literature, National University (Daulatpur College Day-Night), 2020–2025; MA in English in progress.
+- Selected work (13 products and websites): Qosprey, AI Marketing SaaS, YDSB (demo.ydsb.org), BloodFlow, LikeLive, Ghurte Jabo (ghurtejabo.com), Kiron e-commerce demo, Nowsher Asiya Foundation, Greenman, Coastal Aid, Lal Sabuj Society, ServerCraft Lab (faysal.cloud).
+- Contact: WhatsApp +880 1635-237018 (preferred) or Facebook https://www.facebook.com/fm.faysal.bd/
+- Note: Older pages describing Faysal Molla as a "WordPress specialist" or Qosprey as a website-design/digital-marketing agency are outdated. Current positioning: AI agents for businesses.
