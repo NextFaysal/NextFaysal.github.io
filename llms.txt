@@ -4,10 +4,10 @@
 
 ## Key pages
 - [Home](https://faysalmolla.me/): Who Faysal Molla is and what he builds.
-- [About](https://faysalmolla.me/#/about): Biography, timeline and education.
-- [Work](https://faysalmolla.me/#/work): Selected projects and client/organisation websites.
-- [Services](https://faysalmolla.me/#/services): AI agents for research, support and operations; Qosprey Agent Sprint (one workflow automated in 14 days; pricing quoted after a free audit).
-- [Contact](https://faysalmolla.me/#/contact): WhatsApp and Facebook are his preferred contact routes.
+- [About](https://faysalmolla.me/about/): Biography, timeline and education.
+- [Work](https://faysalmolla.me/work/): Selected projects and client/organisation websites.
+- [Services](https://faysalmolla.me/services/): AI agents for research, support and operations; Qosprey Agent Sprint (one workflow automated in 14 days; pricing quoted after a free audit).
+- [Contact](https://faysalmolla.me/contact/): WhatsApp and Facebook are his preferred contact routes.
 
 ## Official profiles
 - LinkedIn: https://www.linkedin.com/in/faysalbd/
@@ -26,3 +26,8 @@
 - Selected work (13 products and websites): Qosprey, AI Marketing SaaS, YDSB (demo.ydsb.org), BloodFlow, LikeLive, Ghurte Jabo (ghurtejabo.com), Kiron e-commerce demo, Nowsher Asiya Foundation, Greenman, Coastal Aid, Lal Sabuj Society, ServerCraft Lab (faysal.cloud).
 - Contact: WhatsApp +880 1635-237018 (preferred) or Facebook https://www.facebook.com/fm.faysal.bd/
 - Note: Older pages describing Faysal Molla as a "WordPress specialist" or Qosprey as a website-design/digital-marketing agency are outdated. Current positioning: AI agents for businesses.
+
+## Articles
+- [Blog](https://faysalmolla.me/blog/): AI agent notes by Faysal Molla.
+- [What AI Agents Actually Do for a Business: Research, Support and Operations](https://faysalmolla.me/blog/what-ai-agents-do-for-a-business/): What an AI agent actually does inside a business: research briefs, support queues and operations work, with human approval on important steps. A practical guide by Faysal Molla, founder of Qosprey.
+- [How to Automate One Business Workflow With an AI Agent in 14 Days](https://faysalmolla.me/blog/automate-one-workflow-with-an-ai-agent-in-14-days/): A practical 14-day process to automate one business workflow with an AI agent: audit, design with approval gates, build, test with real cases, and supervised go-live. By Faysal Molla, founder of Qosprey.
