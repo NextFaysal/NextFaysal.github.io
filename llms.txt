@@ -41,6 +41,7 @@
 
 ## Articles
 - [Blog](https://faysalmolla.me/blog/): AI agent notes by Faysal Molla.
+- [How an AI Agent Triages Customer Support Without Losing the Human Touch](https://faysalmolla.me/blog/ai-agent-customer-support-triage/): An AI agent triages customer support by sorting each request by intent, urgency and risk, drafting replies from approved sources, and handing sensitive cases to a person with full context. By Faysal Molla.
 - [How an AI Agent Qualifies Inbound Leads Before Your Team Replies](https://faysalmolla.me/blog/ai-agent-lead-qualification-workflow/): An AI agent qualifies inbound leads by checking fit against your criteria, preparing a brief and draft reply, and routing it for human approval. By Faysal Molla.
 - [Human Approval Gates: How to Let an AI Agent Work Without Losing Control](https://faysalmolla.me/blog/human-approval-gates-for-ai-agents/): A human approval gate lets an AI agent prepare the work while a person approves anything customer-facing or hard to undo. How to design one, by Faysal Molla of Qosprey.
 - [What AI Agents Actually Do for a Business: Research, Support and Operations](https://faysalmolla.me/blog/what-ai-agents-do-for-a-business/): What an AI agent actually does inside a business: research briefs, support queues and operations work, with human approval on important steps. A practical guide by Faysal Molla, founder of Qosprey.
